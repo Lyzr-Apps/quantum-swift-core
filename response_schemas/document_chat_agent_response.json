@@ -1,0 +1,65 @@
+{
+  "agent_name": "Document Chat Agent",
+  "agent_id": "6961743dc57d451439d4d3a2",
+  "agent_purpose": "research",
+  "description": "Answers questions from the Copilot vs Lyzr comparison document with sources and related topics",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "string"
+      ],
+      "confidence": "number",
+      "related_topics": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "The main differences between Copilot and Lyzr center around their scope, deployment flexibility, integration capabilities, and depth of automation. Copilot is designed to handle surface-level tasks inside Microsoft apps such as Outlook, Teams, and Word, offering productivity features like summarization, drafting, and task automation within the Microsoft 365 ecosystem. Copilot Studio allows for low-code agent creation but remains tied to the Microsoft environment. In contrast, Lyzr is an enterprise AI-agent platform that enables the building, deployment, and scaling of intelligent agents across any workflow. Lyzr supports industry and function-specific agents that automate full business workflows, offers no-code and low-code customization, and is deployable as SaaS, private, or hybrid, offering strong data governance and responsible AI controls. Lyzr provides broader integrations beyond Microsoft tools, multi-agent collaboration, and supports deeper automation for end-to-end enterprise use cases, making it more suitable for organizations seeking comprehensive cross-system automation beyond the Microsoft ecosystem.",
+      "sources": [
+        "Copilot vs Lyzr-compressed (2).pdf, chunk 0"
+      ],
+      "confidence": 0.95,
+      "related_topics": [
+        "Enterprise automation platforms",
+        "AI agent deployment models",
+        "Business workflow automation"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Document Chat Agent",
+      "timestamp": "2024-06-10T15:32:14Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-09T21:34:24.675617",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "The main differences between Copilot and Lyzr center around their scope, deployment flexibility, integration capabilities, and depth of automation. Copilot is designed to handle surface-level tasks inside Microsoft apps such as Outlook, Teams, and Word, offering productivity features like summarization, drafting, and task automation within the Microsoft 365 ecosystem. Copilot Studio allows for low-code agent creation but remains tied to the Microsoft environment. In contrast, Lyzr is an enterprise AI-agent platform that enables the building, deployment, and scaling of intelligent agents across any workflow. Lyzr supports industry and function-specific agents that automate full business workflows, offers no-code and low-code customization, and is deployable as SaaS, private, or hybrid, offering strong data governance and responsible AI controls. Lyzr provides broader integrations beyond Microsoft tools, multi-agent collaboration, and supports deeper automation for end-to-end enterprise use cases, making it more suitable for organizations seeking comprehensive cross-system automation beyond the Microsoft ecosystem.",
+      "sources": [
+        "Copilot vs Lyzr-compressed (2).pdf, chunk 0"
+      ],
+      "confidence": 0.95,
+      "related_topics": [
+        "Enterprise automation platforms",
+        "AI agent deployment models",
+        "Business workflow automation"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Document Chat Agent",
+      "timestamp": "2024-06-10T15:32:14Z"
+    }
+  },
+  "test_passed": true
+}
